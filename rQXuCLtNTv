@@ -1,0 +1,20 @@
+```python
+import random
+
+def generate_random_number():
+    return random.randint(1, 100)
+
+random_number = generate_random_number()
+
+if random_number % 2 == 0:
+    print(f"{random_number} is even")
+else:
+    print(f"{random_number} is odd")
+
+if random_number > 50:
+    print(f"{random_number} is greater than 50")
+elif random_number < 30:
+    print(f"{random_number} is less than 30")
+else:
+    print(f"{random_number} is between 30 and 50")
+```
